@@ -84,7 +84,10 @@ app.get("/", (req, res) => {
   res.send("Backend running 🚀");
 });
 
-const PORT = 5000;
+
+// ✅ IMPORTANT FIX (for deployment)
+const PORT = process.env.PORT || 5000;
+
 app.listen(PORT, () => {
-  console.log(`Server running on port ${PORT}`);
+  console.log("Server running on port " + PORT);
 });
