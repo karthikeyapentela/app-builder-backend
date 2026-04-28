@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "email": "test@gmail.com",
+      "password": "123456"
+    },
+    {
+      "email": "user@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Learn React",
+      "description": "Frontend basics",
+      "completed": "true"
+    },
+    {
+      "title": "Build API",
+      "description": "Backend work",
+      "completed": "false"
+    },
+    {
+      "priority": 5,
+      "dueDate": "2026-04-29",
+      "title": "project",
+      "description": "must complete 1 project"
+    }
+  ]
+}
